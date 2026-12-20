@@ -7,3 +7,5 @@ This text was added originally in remote repo only, after line 3.
 This line was added while sampling the reset option.
 
 Trying tp trigger rebase error.
+
+This line added from web UI only, while exploring git rebase.
