@@ -4,4 +4,4 @@ This line was first changed in the local repo.
 
 This line added while exploring the rebase option.
 
-Rebase error did not trigger due to incorrect sequence taken. Triggering merge conflict.
+This line added in remote only.
