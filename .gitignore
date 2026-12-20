@@ -1,0 +1,5 @@
+.ideas/*
+.env
+node_modules/*
+.logs
+.log
